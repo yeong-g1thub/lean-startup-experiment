@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>학습 진도 관리 서비스</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Study Tracker</h1>
+            <p>나의 학습 목표와 진행 상황을 관리하세요.</p>
+        </header>
+
+        <!-- 사용자 정보 -->
+        <section class="user-section">
+            <label for="userId">테스트 사용자 ID</label>
+            <input
+                type="text"
+                id="userId"
+                placeholder="예: U01"
+                value="U01"
+            >
+
+            <button id="startTest">사용자 적용</button>
+
+            <p id="userInfo"></p>
+        </section>
+
+        <!-- 학습 목표 등록 -->
+        <section class="card">
+
+            <h2>학습 목표 등록</h2>
+
+            <div class="input-group">
+
+                <input
+                    type="text"
+                    id="subject"
+                    placeholder="과목명 (예: 데이터베이스)"
+                >
+
+                <input
+                    type="text"
+                    id="task"
+                    placeholder="학습 내용 (예: SQL 복습)"
+                >
+
+                <button id="addButton">추가</button>
+
+            </div>
+
+        </section>
+
+        <!-- 학습 진행률 -->
+        <section class="card">
+
+            <h2>학습 진행 상황</h2>
+
+            <div id="progress-area"></div>
+
+        </section>
+
+        <!-- 학습 목록 -->
+        <section class="card">
+
+            <h2>학습 목록</h2>
+
+            <ul id="taskList"></ul>
+
+        </section>
+
+        <!-- 테스트 기록 -->
+        <section class="card">
+
+            <h2>실험 정보</h2>
+
+            <p>현재 그룹: <strong id="groupInfo">-</strong></p>
+
+            <p>방문 횟수: <strong id="visitCount">0</strong></p>
+
+            <button id="exportButton">
+                실험 데이터 CSV 다운로드
+            </button>
+
+        </section>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
